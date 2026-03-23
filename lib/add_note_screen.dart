@@ -1,50 +1,54 @@
 import 'package:flutter/material.dart';
 
+// Add Note Screen class
 class AddNoteScreen extends StatelessWidget {
   const AddNoteScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      // 💗 Background color (basic + allowed)
+
+      // Set the background color of the screen (light pink)
       backgroundColor: const Color(0xFFFCE4EC),
 
+      // Top App Bar
       appBar: AppBar(
-        title: const Text("Add Note"),
+        title: const Text("Add Note"), // Title displayed in AppBar
       ),
 
+      // Main body with padding
       body: Padding(
-        padding: const EdgeInsets.all(16.0),
+        padding: const EdgeInsets.all(16.0), // Adds space around content
         child: Column(
           children: [
 
-            // Title field
+            // TextField for entering note title
             TextField(
               decoration: const InputDecoration(
-                labelText: "Title",
+                labelText: "Title", // Label for the input field
+                border: OutlineInputBorder(), // Border style
+              ),
+            ),
+
+            const SizedBox(height: 10), // Space between fields
+
+            // TextField for entering note description
+            TextField(
+              maxLines: 5, // Allows multiple lines of text
+              decoration: const InputDecoration(
+                labelText: "Description", // Label for the input field
                 border: OutlineInputBorder(),
               ),
             ),
 
-            const SizedBox(height: 10),
-
-            // Description field
-            TextField(
-              maxLines: 5,
-              decoration: const InputDecoration(
-                labelText: "Description",
-                border: OutlineInputBorder(),
-              ),
-            ),
-
-            const SizedBox(height: 20),
+            const SizedBox(height: 20), // Space before button
 
             // Save button
             ElevatedButton(
               onPressed: () {
-                // Save logic later
+                // TODO: Add logic to save the note
               },
-              child: const Text("Save"),
+              child: const Text("Save"), // Button text
             ),
 
           ],

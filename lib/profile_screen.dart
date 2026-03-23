@@ -1,27 +1,36 @@
 import 'package:flutter/material.dart';
 
+// Profile Screen (Stateless because data is fixed for now)
 class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Center( // 👈 ye pura content center me laata hai
+
+      // Center widget aligns all content in the middle of the screen
+      body: Center(
         child: Column(
-          mainAxisAlignment: MainAxisAlignment.center, // 👈 vertical center
+
+          // Aligns children vertically in the center
+          mainAxisAlignment: MainAxisAlignment.center,
+
           children: const [
+
+            // Profile icon (circular avatar)
             CircleAvatar(
-              radius: 50,
-              backgroundColor: Colors.pink,
+              radius: 50, // Size of the circle
+              backgroundColor: Colors.pink, // Background color
               child: Icon(
-                Icons.person,
+                Icons.person, // Person icon
                 size: 50,
                 color: Colors.white,
               ),
             ),
 
-            SizedBox(height: 10),
+            SizedBox(height: 10), // Space between icon and text
 
+            // User name text
             Text(
               "Poorva",
               style: TextStyle(
